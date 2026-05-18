@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy>=1.24
+pyyaml>=6.0
+
+# Optional data providers for real A-share market data.
+# Install them when you are ready to connect external data sources:
+# akshare>=1.16
+# tushare>=1.4

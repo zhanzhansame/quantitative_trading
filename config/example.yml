@@ -1,0 +1,20 @@
+data:
+  csv_path: data/sample_ashare_daily.csv
+  start: "2024-01-02"
+  end: "2024-01-31"
+  symbols:
+    - "000001.SZ"
+    - "600000.SH"
+
+backtest:
+  initial_cash: 1000000
+  commission_rate: 0.0003
+  stamp_tax_rate: 0.001
+  slippage_rate: 0.0002
+  max_position_weight: 0.5
+
+strategy:
+  class: aqt.strategies.dual_ma:DualMovingAverageStrategy
+  params:
+    short_window: 3
+    long_window: 6
